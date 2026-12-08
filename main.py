@@ -22,6 +22,7 @@ def main():
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(LINE)
+        fh.flush()
     print(LINE)
     return 0
 
